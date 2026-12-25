@@ -19,6 +19,8 @@ if (process.env.NEXT_PUBLIC_MODEL_CDN_URL) {
 if (env.backends.onnx.wasm) {
   env.backends.onnx.wasm.numThreads = 1;
   env.backends.onnx.wasm.simd = true;
+  env.backends.onnx.wasm.wasmPaths =
+    "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/";
 }
 
 const MODEL_REPOS = {

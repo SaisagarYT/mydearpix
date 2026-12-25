@@ -4,8 +4,11 @@ import * as ort from "onnxruntime-web";
 import { fetchAndCacheWeight, resolveWeightUrl } from "@/lib/model-cache";
 
 // Single-threaded WASM SIMD keeps zero COOP/COEP headers (100% AdSense compatible)
+// Serve large .wasm binaries from jsDelivr CDN so static output stays under Cloudflare Pages' 25 MiB file limit
 ort.env.wasm.numThreads = 1;
 ort.env.wasm.simd = true;
+ort.env.wasm.wasmPaths =
+  "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/";
 
 interface EraserRequest {
   type: "run";

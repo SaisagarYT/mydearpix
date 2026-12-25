@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" role="img" aria-label="MyDearPDF Fox Emblem">
+  <!-- Bold Outer Silhouette (Clean Brave-style Crest Hugging the Ears) -->
+  <polygon points="18,12 46,28 60,16 74,28 102,12 104,48 96,76 60,114 24,76 16,48" fill="#141413" />
+
+  <!-- Outer Ears -->
+  <polygon points="21,18 45,33 30,52" fill="#D94420" />
+  <polygon points="21,18 30,52 19,46" fill="#B83314" />
+  <polygon points="26,26 39,34 31,45" fill="#141413" />
+
+  <polygon points="99,18 75,33 90,52" fill="#D94420" />
+  <polygon points="99,18 90,52 101,46" fill="#B83314" />
+  <polygon points="94,26 81,34 89,45" fill="#141413" />
+
+  <!-- Forehead Crown Facets -->
+  <polygon points="60,20 45,33 60,46" fill="#EC643E" />
+  <polygon points="60,20 75,33 60,46" fill="#D94420" />
+  <polygon points="60,46 45,33 36,48" fill="#D94420" />
+  <polygon points="60,46 75,33 84,48" fill="#BF3818" />
+
+  <!-- Upper Cheek Armor -->
+  <polygon points="30,52 45,33 36,48 22,60" fill="#B83314" />
+  <polygon points="90,52 75,33 84,48 98,60" fill="#B83314" />
+
+  <!-- Brow Plates Framing the Eyes -->
+  <polygon points="36,48 60,46 46,58" fill="#BF3818" />
+  <polygon points="84,48 60,46 74,58" fill="#A62D12" />
+
+  <!-- Snout Bridge -->
+  <polygon points="60,46 46,58 60,88" fill="#EC643E" />
+  <polygon points="60,46 74,58 60,88" fill="#D94420" />
+  <polygon points="46,58 50,78 60,88" fill="#C93B1A" />
+  <polygon points="74,58 70,78 60,88" fill="#B83314" />
+
+  <!-- Sculpted White Fox Cheeks -->
+  <polygon points="22,60 36,48 46,58 50,78 29,74" fill="#FFFFFF" />
+  <polygon points="98,60 84,48 74,58 70,78 91,74" fill="#F2EFE8" />
+
+  <!-- Lower Jaw & Chin Facets -->
+  <polygon points="29,74 50,78 60,96 42,88" fill="#E8E4DA" />
+  <polygon points="91,74 70,78 60,96 78,88" fill="#DCD7CA" />
+
+  <!-- Sharp Lower Collar Point -->
+  <polygon points="60,96 46,90 60,110" fill="#D94420" />
+  <polygon points="60,96 74,90 60,110" fill="#B83314" />
+
+  <!-- Geometric Diamond Nose -->
+  <polygon points="60,82 50,89 60,98 70,89" fill="#141413" />
+  <polygon points="60,84 55,89 60,90 65,89" fill="#3A3835" />
+
+  <!-- Fierce Angular Eyes (Rendered on TOP of cheeks for razor clarity) -->
+  <polygon points="31,52 46,57 40,62 29,57" fill="#141413" />
+  <polygon points="89,52 74,57 80,62 91,57" fill="#141413" />
+  <!-- Crisp Catchlights -->
+  <polygon points="36,54.5 41,56.2 37.5,58" fill="#FFFFFF" />
+  <polygon points="84,54.5 79,56.2 82.5,58" fill="#FFFFFF" />
+</svg>

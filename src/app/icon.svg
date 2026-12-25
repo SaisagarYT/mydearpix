@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" role="img" aria-label="MyDearPIX Deer Emblem">
+  <!-- Bold Outer Antler Silhouettes (Darkroom Ink outline) -->
+  <polygon points="44,44 26,34 12,10 23,12 33,27 38,8 46,12 43,29 52,36" fill="#141413" />
+  <polygon points="76,44 94,34 108,10 97,12 87,27 82,8 74,12 77,29 68,36" fill="#141413" />
+
+  <!-- Continuous Solid Antler Beams (Stay connected & bold on dark surfaces too!) -->
+  <polygon points="45,38 30,31 18,14 23,15 34,29 40,12 44,14 40,31 48,35" fill="#D94420" />
+  <polygon points="40,12 44,14 40,31 36,28" fill="#EC643E" />
+
+  <polygon points="75,38 90,31 102,14 97,15 86,29 80,12 76,14 80,31 72,35" fill="#BF3818" />
+  <polygon points="80,12 76,14 80,31 84,28" fill="#D94420" />
+
+  <!-- Slightly Angled Regal Ears -->
+  <polygon points="10,36 41,41 37,54 15,50" fill="#141413" />
+  <polygon points="15,40 38,44 35,51 19,48" fill="#B83314" />
+  <polygon points="22,43 35,45 33,49 24,47" fill="#FFFFFF" />
+
+  <polygon points="110,36 79,41 83,54 105,50" fill="#141413" />
+  <polygon points="105,40 82,44 85,51 101,48" fill="#A62D12" />
+  <polygon points="98,43 85,45 87,49 96,47" fill="#F2EFE8" />
+
+  <!-- Bold Head Shield Silhouette -->
+  <polygon points="60,29 84,42 88,62 78,86 60,114 42,86 32,62 36,42" fill="#141413" />
+
+  <!-- Crown & Forehead Facets -->
+  <polygon points="60,34 40,45 60,56" fill="#EC643E" />
+  <polygon points="60,34 80,45 60,56" fill="#D94420" />
+  <polygon points="40,45 36,61 60,56" fill="#D94420" />
+  <polygon points="80,45 84,61 60,56" fill="#BF3818" />
+
+  <!-- Brow & Temple Plates -->
+  <polygon points="36,61 48,66 60,56" fill="#B83314" />
+  <polygon points="84,61 72,66 60,56" fill="#A62D12" />
+
+  <!-- Sculpted Nose Bridge -->
+  <polygon points="60,56 48,66 52,88 60,92" fill="#EC643E" />
+  <polygon points="60,56 72,66 68,88 60,92" fill="#D94420" />
+
+  <!-- Clean White Muzzle & Cheek Facets -->
+  <polygon points="36,61 48,66 52,88 45,84" fill="#FFFFFF" />
+  <polygon points="84,61 72,66 68,88 75,84" fill="#F2EFE8" />
+
+  <!-- Lower Chin & Collar -->
+  <polygon points="45,84 52,88 60,104 49,96" fill="#E8E4DA" />
+  <polygon points="75,84 68,88 60,104 71,96" fill="#DCD7CA" />
+  <polygon points="60,104 51,98 60,110" fill="#D94420" />
+  <polygon points="60,104 69,98 60,110" fill="#B83314" />
+
+  <!-- Crisp Geometric Stag Nose -->
+  <polygon points="60,85 52,91 60,99 68,91" fill="#141413" />
+  <polygon points="60,87 56,91 60,92 64,91" fill="#3A3835" />
+
+  <!-- Calm Alert Eyes (On Top for Razor Clarity) -->
+  <polygon points="38,59 49,64 46,69 38,65" fill="#141413" />
+  <polygon points="82,59 71,64 74,69 82,65" fill="#141413" />
+  <polygon points="41.5,61.5 45.8,63.4 43.2,65.2" fill="#FFFFFF" />
+  <polygon points="78.5,61.5 74.2,63.4 76.8,65.2" fill="#FFFFFF" />
+</svg>
